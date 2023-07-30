@@ -4,9 +4,9 @@
 > 질문과 피드백은 언제나 환영입니다 🙃
 
 ## 🧑‍💻 팀원 소개
-| [BE] 최규현 | [BE] 권민아 | [FE] 이승현                                                 | [FE] 엄석훈                                                | [AND] 박세영 | [AND] 김유빈 |
-|----------|----------|----------------------------------------------------------|---------------------------------------------------------|-----------|-----------|
-|<img src="https://github.com/rbgus2002.png" width="100"> | <img src="https://github.com/mingulmangul.png" width="100"> | <img src="https://github.com/sseungki98.png" width="100"> | <img src="https://github.com/tommya98.png" width="100"> | <img src="https://github.com/sey2.png" width="100"> | <img src="https://github.com/gogumaC.png" width="100">
+| [[BE] 최규현](https://github.com/rbgus2002)                | [[BE] 권민아](https://github.com/mingulmangul)                                                | [[FE] 이승현](https://github.com/sseungki98)                         | [[FE] 엄석훈](https://github.com/tommya98)                         | [[AND] 박세영](https://github.com/sey2)                                       | [[AND] 김유빈](https://github.com/gogumaC)                         |
+|---------------------------------------------------------|-------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------|-----------------------------------------------------|--------------------------------------------------------|
+| <img src="https://github.com/rbgus2002.png" width="100"> | <img src="https://github.com/mingulmangul.png" width="100"> | <img src="https://github.com/sseungki98.png" width="100"> | <img src="https://github.com/tommya98.png" width="100"> | <img src="https://github.com/sey2.png" width="100"> | <img src="https://github.com/gogumaC.png" width="100"> 
 
 <br>
 
