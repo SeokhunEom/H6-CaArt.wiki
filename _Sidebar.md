@@ -18,6 +18,8 @@
 
 ### ☀️ Meetings
 
+### 🌵 Reviews
+
 ### 🌈 Daily Scrums
 <details>
  <summary> 1주차 </summary>
