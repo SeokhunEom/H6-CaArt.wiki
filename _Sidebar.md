@@ -1,1 +1,1 @@
-.
+### [🏠 Home](https://github.com/softeerbootcamp-2nd/H6-tmp/wiki)
