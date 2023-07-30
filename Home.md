@@ -8,13 +8,6 @@
 |----------|----------|----------------------------------------------------------|---------------------------------------------------------|-----------|-----------|
 |<img src="https://github.com/rbgus2002.png" width="100"> | <img src="https://github.com/mingulmangul.png" width="100"> | <img src="https://github.com/sseungki98.png" width="100"> | <img src="https://github.com/tommya98.png" width="100"> | <img src="https://github.com/sey2.png" width="100"> | <img src="https://github.com/gogumaC.png" width="100">
 
-
-
-
-[//]: # (|----------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------|)
-
-[//]: # (| <img src="https://github.com/rbgus2002.png" width="100"> | <img src="https://github.com/who-is-hu.png" width="100"> | <img src="https://github.com/ChanYangYu.png" width="100"> | <img src="https://github.com/yuchanleeme.png" width="100"> |)
-
 <br>
 
 ---
