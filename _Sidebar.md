@@ -6,7 +6,7 @@
 - [ERD 🧩]( )
 
 ### 🤝 Rules
-- [그라운드 룰 ⛳️](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/그라운드-룰)
+- [그라운드 룰 ⛳️](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/그라운드-룰-⛳️)
 - [개발 문화 🏓]( )
 - [컨벤션 📐]( )
 
