@@ -65,18 +65,18 @@
 
 ---
 
-### 👔 [Backend]
-[코딩 컨벤션]( )
+### 👔 [BE]
+[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/BE-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 #### 🛠 Tech Posts & Trouble Shootings
 
-### 🛤 [Frontend]
-[코딩 컨벤션]( )
+### 🛤 [FE]
+[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/FE-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 #### 🛠 Tech Posts & Trouble Shootings
 
-### 🛸 [Android]
-[코딩 컨벤션]( )
+### 🛸 [AND]
+[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/AND-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 #### 🛠 Tech Posts & Trouble Shootings
 
