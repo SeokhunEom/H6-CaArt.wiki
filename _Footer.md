@@ -1,1 +1,1 @@
-💻 Team6 - (Team Name) 💻
+💻 [H6-CaArt] “Done is better than perfect” 💻
