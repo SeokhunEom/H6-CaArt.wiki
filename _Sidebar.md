@@ -7,8 +7,7 @@
 
 ### 🤝 Rules
 - [그라운드 룰 ⛳️](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/그라운드-룰-⛳️)
-- [개발 문화 🏓]( )
-- [컨벤션 📐]( )
+- [컨벤션 📐](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%93%90)
 
 ### 🛠 Tech Posts
 
