@@ -9,27 +9,75 @@
 - [그라운드 룰 ⛳️](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/그라운드-룰-⛳️)
 - [컨벤션 📐](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%93%90)
 
-### 🛠 Tech Posts
-
-
-### 💥 Trouble Shootings
-
-
 ### ☀️ Meetings
 
 
 ### 🌵 Reviews
 <details>
- <summary> 1주차 </summary>
- <ul>
-  <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1일차 회고</a></li>
+    <summary> 1주차 </summary>
+    <ul>
+      <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1일차 회고</a></li>
+    </ul> 
+</details>
+
+<details>
+    <summary> 2주차 </summary>
+    <ul>
+    </ul> 
+</details>
+
+<details>
+    <summary> 3주차 </summary>
+    <ul>
+    </ul> 
+</details>
+
+<details>
+    <summary> 4주차 </summary>
+    <ul>
+    </ul> 
 </details>
 
 ### 🌈 Scrums
 <details>
- <summary> 1주차 </summary>
- <ul>
-  <li><a href=""> 2일차 스크럼</a></li>
+    <summary> 1주차 </summary>
+    <ul>
+    </ul> 
 </details>
+
+<details>
+    <summary> 2주차 </summary>
+    <ul>
+    </ul> 
+</details>
+
+<details>
+    <summary> 3주차 </summary>
+    <ul>
+    </ul> 
+</details>
+
+<details>
+    <summary> 4주차 </summary>
+    <ul>
+    </ul> 
+</details>
+
+---
+
+### 👔 [Backend]
+[코딩 컨벤션]( )
+
+#### 🛠 Tech Posts & Trouble Shootings
+
+### 🛤 [Frontend]
+[코딩 컨벤션]( )
+
+#### 🛠 Tech Posts & Trouble Shootings
+
+### 🛸 [Android]
+[코딩 컨벤션]( )
+
+#### 🛠 Tech Posts & Trouble Shootings
 
 <br>
