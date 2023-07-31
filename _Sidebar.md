@@ -17,6 +17,19 @@
 
 ### ☀️ Meetings
 
+
 ### 🌵 Reviews
+<details>
+ <summary> 1주차 </summary>
+ <ul>
+  <li><a href=""> 1일차 회고</a></li>
+</details>
+
+### 🌈 Scrums
+<details>
+ <summary> 1주차 </summary>
+ <ul>
+  <li><a href=""> 2일차 스크럼</a></li>
+</details>
 
 <br>
