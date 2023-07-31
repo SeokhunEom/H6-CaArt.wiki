@@ -20,21 +20,4 @@
 
 ### 🌵 Reviews
 
-### 🌈 Daily Scrums
-<details>
- <summary> 1주차 </summary>
- <ul>
-<br>
-  <li><a href=""> 1일차 스크럼</a></li>
-<br>
-  <li><a href=""> 2일차 스크럼</a></li>
-<br>
-  <li><a href=""> 3일차 스크럼</a></li>
-<br>  
-<li><a href=" "> 4일차 스크럼</a></li>
-<br>  
-<li><a href=" "> 5일차 스크럼</a></li>
-</ul> 
-</details>
-
 <br>
