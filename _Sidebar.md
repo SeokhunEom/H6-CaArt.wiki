@@ -8,6 +8,9 @@
 ### 🤝 Rules
 - [그라운드 룰 ⛳️](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/그라운드-룰-⛳️)
 - [컨벤션 📐](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%93%90)
+- [코딩 컨벤션 🚜](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/BE-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+-  [프로젝트 컨벤션 🌊]()
+-  [브랜치 전략 🌳]()
 
 ### ☀️ Meetings
 
@@ -65,19 +68,10 @@
 
 ---
 
-### 👔 [BE]
-[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/BE-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+### 🛠 Tech Posts & Trouble Shootings
 
-#### 🛠 Tech Posts & Trouble Shootings
-
-### 🛤 [FE]
-[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/FE-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-#### 🛠 Tech Posts & Trouble Shootings
-
-### 🛸 [AND]
-[코딩 컨벤션](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/AND-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-#### 🛠 Tech Posts & Trouble Shootings
+#### 💪🏼 [BE]
+#### 🛤 [FE]
+#### 🛸 [AND]
 
 <br>
