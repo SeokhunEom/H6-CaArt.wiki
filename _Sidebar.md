@@ -17,7 +17,8 @@
 <details>
     <summary> 1주차 </summary>
     <ul>
-      <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1일차 회고</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1일차 회고</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 2일차 회고</a></li>
     </ul> 
 </details>
 
