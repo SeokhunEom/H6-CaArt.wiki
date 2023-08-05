@@ -17,11 +17,11 @@
 <details>
     <summary> 1주차 </summary>
     <ul>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1일차 회고</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 2일차 회고</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0803_retrospecitve"> 3일차 회고</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0804_retrospecitve"> 4일차 회고</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0805_retrospecitve"> 5일차 회고</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0731_retrospecitve"> 07/31</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0801_retrospecitve"> 08/01</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0802_retrospecitve"> 08/02</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0803_retrospecitve"> 08/03</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0804_retrospecitve"> 08/04</a></li>
     </ul> 
 </details>
 
@@ -47,8 +47,8 @@
 <details>
     <summary> 1주차 </summary>
     <ul>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 07/31</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 08/01</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0801_scrum"> 07/31</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0801_scrum"> 08/01</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0802_scrum"> 08/02</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0803_scrum"> 08/03</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0804_scrum"> 08/04</a></li>
