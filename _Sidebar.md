@@ -44,8 +44,11 @@
 <details>
     <summary> 1주차 </summary>
     <ul>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 1일차 스크럼</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 2일차 스크럼</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 07/31</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 08/01</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0802_scrum"> 08/02</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0803_scrum"> 08/03</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0804_scrum"> 08/04</a></li>
     </ul> 
 </details>
 
