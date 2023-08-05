@@ -44,6 +44,7 @@
 <details>
     <summary> 1주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 1일차 스크럼</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2%EC%9D%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 2일차 스크럼</a></li>
     </ul> 
 </details>
