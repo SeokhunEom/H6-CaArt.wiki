@@ -11,7 +11,7 @@
 - [코드 컨벤션 🚜](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### ☀️ Meetings
-
+- [1주차 스프린트 🦄](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week1_sprint)
 
 ### 🌵 Reviews
 <details>
@@ -22,7 +22,6 @@
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0802_retrospecitve"> 08/02</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0803_retrospecitve"> 08/03</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0804_retrospecitve"> 08/04</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week1_sprint"> week1 sprint</a></li>
     </ul> 
 </details>
 
