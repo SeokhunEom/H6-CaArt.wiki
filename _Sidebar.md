@@ -58,6 +58,11 @@
 <details>
     <summary> 2주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0807_scrum"> 08/07</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0808_scrum"> 08/08</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0809_scrum"> 08/09</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0810_scrum"> 08/10</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0811_scrum"> 08/11</a></li>
     </ul> 
 </details>
 
