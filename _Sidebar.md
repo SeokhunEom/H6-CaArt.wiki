@@ -28,6 +28,11 @@
 <details>
     <summary> 2주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0807_retrospecitve"> 08/07</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0808_retrospecitve"> 08/08</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0809_retrospecitve"> 08/09</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0810_retrospecitve"> 08/10</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0811_retrospecitve"> 08/11</a></li>
     </ul> 
 </details>
 
