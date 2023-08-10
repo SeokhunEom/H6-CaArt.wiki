@@ -88,7 +88,13 @@
 ### 🛠 Tech Posts & Trouble Shootings
 
 #### 💪🏼 [BE]
+
 #### 🛤 [FE]
+* [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
+* [[이승현] 프로토타입 패턴이란?](https://seunghyunfe.tistory.com/3)
+
 #### 🛸 [AND]
+* [[박세영] Android의 Data Binding: DataBindingUtil vs Binding.inflate]()
+* [[김유빈] 커스텀 다이얼로그 구현]()
 
 <br>
