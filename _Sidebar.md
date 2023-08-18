@@ -100,9 +100,11 @@
 #### 🛤 [FE]
 * [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
 * [[이승현] 프로토타입 패턴이란?](https://seunghyunfe.tistory.com/3)
+* [[이승현] 프로토타입 패턴이란?](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2week_FE_tech_post_1)
 
 #### 🛸 [AND]
 * [[박세영] Android의 Data Binding: DataBindingUtil vs Binding.inflate](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1week_AOS_tech_post_1)
 * [[김유빈] 커스텀 다이얼로그 구현](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1week_AOS_tech_post_2)
+* [[박세영] DI, Hilt 뽀개기](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2week_AOS_tech_post_3)
 
 <br>
