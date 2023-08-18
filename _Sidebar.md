@@ -100,7 +100,7 @@
 #### 🛤 [FE]
 * [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
 * [[이승현] 프로토타입 패턴이란?](https://seunghyunfe.tistory.com/3)
-* [[이승현] 프로토타입 패턴이란?](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2week_FE_tech_post_1)
+* [[엄석훈] 타입스크립트 제네릭이란?](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2week_FE_tech_post_1)
 
 #### 🛸 [AND]
 * [[박세영] Android의 Data Binding: DataBindingUtil vs Binding.inflate](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1week_AOS_tech_post_1)
