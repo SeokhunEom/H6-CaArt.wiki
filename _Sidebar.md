@@ -12,8 +12,8 @@
 
 ### ☀️ Meetings
 - [1주차 스프린트 🦄](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week1_sprint)
-- [2주차 스프린트 🦄](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week2_sprint)
-- [3주차 스프린트 🦄](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week3_sprint)
+- [2주차 스프린트 👔](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week2_sprint)
+- [3주차 스프린트 🚕](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/week3_sprint)
 
 ### 🌵 Reviews
 <details>
