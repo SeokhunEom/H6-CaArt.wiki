@@ -32,13 +32,15 @@
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0808_retrospecitve"> 08/08</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0809_retrospecitve"> 08/09</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0810_retrospecitve"> 08/10</a></li>
-        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0811_retrospecitve"> 08/11</a></li>
     </ul> 
 </details>
 
 <details>
     <summary> 3주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0816_retrospecitve"> 08/16</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0817_retrospecitve"> 08/17</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0818_retrospecitve"> 08/18</a></li>
     </ul> 
 </details>
 
