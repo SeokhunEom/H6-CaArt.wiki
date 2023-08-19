@@ -96,6 +96,7 @@
 ### 🛠 Tech Posts & Trouble Shootings
 
 #### 💪🏼 [BE]
+* [[최규현] Sentry 도입기 (feat. 로그 관리)](https://dmansp.tistory.com/74)
 
 #### 🛤 [FE]
 * [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
