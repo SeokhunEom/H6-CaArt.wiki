@@ -83,11 +83,11 @@ service.getTrimList()
     // Retrofit은 매개변수를 가진 인터페이스를 지원하지 않음 (다음 글 참고)
     validateServiceInterface(service);
     return (T)
-				//Proxy 클래스의 메소드를 사용하여 새로운 프록시 인스턴스를 생성
+       //Proxy 클래스의 메소드를 사용하여 새로운 프록시 인스턴스를 생성
         Proxy.newProxyInstance(
             service.getClassLoader(),
 
-						// 프록시가 구현해야 할 인터페이스 목록을 배열로 제공, 여기서는 service만을 구현하도록 설정되어 있음
+	// 프록시가 구현해야 할 인터페이스 목록을 배열로 제공, 여기서는 service만을 구현하도록 설정되어 있음
             new Class<?>[] {service},
             new InvocationHandler() {
               private final Platform platform = Platform.get();
@@ -262,7 +262,7 @@ fun main() {
 
 ### **다이나믹 프록시**
 
-   →  Retrofit은 Java의 **`Proxy`** 클래스를 사용하여 인터페이스의 다이나믹 프록시를 생성합니다.
+   →  Retrofit은 Java의 `Proxy` 클래스를 사용하여 인터페이스의 다이나믹 프록시를 생성합니다.
    →  프록시는 개발자가 호출하는 메소드에 대한 정보 (메소드 이름, 매개변수, 어노테이션 등)를 알 수 있습니다.  
    →  이를 통해 Retrofit은 어떤 HTTP 요청을 생성해야 하는지 알아냅니다.
 
