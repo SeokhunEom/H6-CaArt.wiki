@@ -354,7 +354,7 @@ private void validateServiceInterface(Class<?> service) {
 
 ### **`Deque`**의 활용
 
-- **`Deque`**는 BFS 방식의 탐색을 효과적으로 수행하기 위한 도구로 사용됩니다.
+- `Deque`는 BFS 방식의 탐색을 효과적으로 수행하기 위한 도구로 사용됩니다.
 - **코드**: **`Deque<Class<?>> check = new ArrayDeque<>(1);`**
     
     이 코드에서 **`ArrayDeque`**의 초기 크기를 1로 설정하는 것은 최적화의 일부일 수 있습니다. 
