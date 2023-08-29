@@ -98,7 +98,7 @@
 #### 💪🏼 [BE]
 * [[최규현] Sentry 도입기 (feat. 로그 관리)](https://dmansp.tistory.com/74)
 * [[최규현] GPT3.5 모델을 활용해서 추천 문구 요약하기](https://flying-guitar-2a3.notion.site/OpenAI-GPT-d87c5e2a73e648698eb489623f1d514d?pvs=4)
-* [[최규현] 스프링에서 OpenAI API 성능을 개선해보아요](https://flying-guitar-2a3.notion.site/OpenAI-API-e4d2536e85ba411e82f5cdb89bd55e13?pvs=4) 
+* [[최규현] 스프링에서 OpenAI API 성능 개선기](https://flying-guitar-2a3.notion.site/OpenAI-API-e4d2536e85ba411e82f5cdb89bd55e13?pvs=4) 
 
 #### 🛤 [FE]
 * [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
