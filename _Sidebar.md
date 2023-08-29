@@ -97,6 +97,7 @@
 
 #### 💪🏼 [BE]
 * [[최규현] Sentry 도입기 (feat. 로그 관리)](https://dmansp.tistory.com/74)
+* [[최규현] GPT3.5 모델을 활용해서 추천 문구 요약하기](https://flying-guitar-2a3.notion.site/OpenAI-GPT-d87c5e2a73e648698eb489623f1d514d?pvs=4)
 
 #### 🛤 [FE]
 * [[이승현] useReducer, useContext를 사용한 전역 상태 관리 with React, TS](https://seunghyunfe.tistory.com/4)
@@ -108,6 +109,7 @@
 * [[박세영] Android의 Data Binding: DataBindingUtil vs Binding.inflate](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1week_AOS_tech_post_1)
 * [[박세영] DI, Hilt 뽀개기](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/2week_AOS_tech_post_3)
 * [[박세영] Retrofit 도입기](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/3week_AOS_tech_post_4)
+* [[박세영] 360도 Spin Image Touble Shooting](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/4week_AOS_tech_post_5)
 * [[김유빈] 커스텀 다이얼로그 구현](https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/1week_AOS_tech_post_2)
 
 <br>
