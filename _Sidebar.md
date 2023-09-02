@@ -40,6 +40,7 @@
 <details>
     <summary> 3주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0814_retrospecitve"> 08/14</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0816_retrospecitve"> 08/16</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0817_retrospecitve"> 08/17</a></li>
         <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0818_retrospecitve"> 08/18</a></li>
@@ -49,6 +50,12 @@
 <details>
     <summary> 4주차 </summary>
     <ul>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0821_retrospecitve"> 08/21</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0822_retrospecitve"> 08/22</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0823_retrospecitve"> 08/23</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0824_retrospecitve"> 08/24</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0825_retrospecitve"> 08/25</a></li>
+        <li><a href="https://github.com/softeerbootcamp-2nd/H6-CaArt/wiki/0828_retrospecitve"> 08/28</a></li>
     </ul> 
 </details>
 
