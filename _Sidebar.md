@@ -106,7 +106,7 @@
 
 ---
 
-### 🛠 Tech Posts & Trouble Shootings
+### 🛠 Tech Posts & Mini seminar
 
 #### 💪🏼 [BE]
 * [[최규현] Sentry 도입기 (feat. 로그 관리)](https://dmansp.tistory.com/74)
